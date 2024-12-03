@@ -35,3 +35,6 @@
 3. 在Arch/Fedora下的证书安装
 4. Mac安装：`无法打开“dev-sidecar”，因为无法验证开发者。` 的解决方案
 5. 在 WSL 中的使用方法
+
+# 三、版本更新日志
+https://github.com/docmirror/dev-sidecar/releases
