@@ -7,7 +7,11 @@
 ## 1、加速服务使用说明：
 
 1. 启动代理服务
-2. 拦截设置：
+
+2. 根证书使用说明：
+    1. [为什么需要安装根证书这么高风险性的步骤](https://github.com/docmirror/dev-sidecar/blob/master/doc/caroot.md)
+
+3. 拦截设置：
     1. 请求拦截器：
         1. OPTIONS请求拦截器（options，请求拦截优先级：101）
         2. 快速成功拦截器（success，请求拦截优先级：102，响应：200）
@@ -22,10 +26,6 @@
         2. 缓存响应拦截器（cacheResponse，响应拦截优先级：202）
         3. 响应篡改拦截器（responseReplace，响应拦截优先级：203）
         4. 脚本拦截器（script，响应拦截优先级：211）
-
-## 2、根证书使用说明：
-
-1. [为什么需要安装根证书这么高风险性的步骤](https://github.com/docmirror/dev-sidecar/blob/master/doc/caroot.md)
 
 
 # 二、问题处理：
