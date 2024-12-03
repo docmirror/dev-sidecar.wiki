@@ -11,7 +11,7 @@
 2. 根证书使用说明：
     1. [为什么需要安装根证书这么高风险性的步骤](https://github.com/docmirror/dev-sidecar/blob/master/doc/caroot.md)
 
-3. 拦截设置：
+3. 拦截功能使用和配置说明：
     1. 请求拦截器：
         1. OPTIONS请求拦截器（options，请求拦截优先级：101）
         2. 快速成功拦截器（success，请求拦截优先级：102，响应：200）
