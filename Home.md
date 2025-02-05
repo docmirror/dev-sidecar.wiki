@@ -31,11 +31,11 @@
 # 三、解决问题：
 
 1. [解决Github访问不了或速度很慢的问题](https://github.com/docmirror/dev-sidecar/wiki/%E8%A7%A3%E5%86%B3Github%E8%AE%BF%E9%97%AE%E4%B8%8D%E4%BA%86%E6%88%96%E9%80%9F%E5%BA%A6%E5%BE%88%E6%85%A2%E7%9A%84%E9%97%AE%E9%A2%98)
-2. Linux安装证书失败的避坑
-3. 解决Linux（deb）系统下无法安装根证书的问题
-4. 在Arch/Fedora下的证书安装
-5. Mac安装：`无法打开“dev-sidecar”，因为无法验证开发者。` 的解决方案
-6. 在 WSL 中的使用方法
+2. [Linux安装证书失败的避坑](https://github.com/docmirror/dev-sidecar/issues/238)
+3. [解决Linux（deb）系统下无法安装根证书的问题](https://github.com/docmirror/dev-sidecar/issues/135)
+4. [在Arch/Fedora下的证书安装](https://github.com/docmirror/dev-sidecar/issues/204)
+5. [Mac安装：`无法打开“dev-sidecar”，因为无法验证开发者。` 的解决方案](https://github.com/docmirror/dev-sidecar/issues/147)
+6. [在 WSL 中的使用方法](https://github.com/docmirror/dev-sidecar/issues/73)
 
 # 四、DevSidecar技术交流群
 
