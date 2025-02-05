@@ -37,6 +37,8 @@
 5. [Mac安装：`无法打开“dev-sidecar”，因为无法验证开发者。` 的解决方案](https://github.com/docmirror/dev-sidecar/issues/147)
 6. [在 WSL 中的使用方法](https://github.com/docmirror/dev-sidecar/issues/73)
 
+[> 点击前往Issue区查找更多帮助信息](https://github.com/docmirror/dev-sidecar/issues)
+
 # 四、DevSidecar技术交流群
 
 - QQ 1群：[390691483](http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=hIG_VClE1CU2gHuLSSTaazMlo6M760iL&authKey=5VUMMwzH5FeabLDbZNZJbqmZk1gfmB%2B%2FlotO%2Brszz%2BW3E8xwKD2hTg2%2FV2LJEKL7&noverify=0&group_code=390691483)，人数：496 / 500
