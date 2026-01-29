@@ -6,9 +6,9 @@ dev-sidecar本体仅支持通过端口代理，在这种情况下无能为力。
 借助clash meta(mihomo)的TUN模式,我们就可以通过Clash建立一张虚拟网卡，让流量走这张网卡全部导向dev-sidecar,这样对应用而言即可无感接入dev-sidecar服务。
 
 # 如何使用
-**注意以下配置仍处于实验阶段**
+**注意以下配置仍处于实验阶段，仅供参考。**
 
-正常开启dev-sidecar后（建议打开dev-sidecar中的【系统代理-代理HTTP请求】），请使用任意支持**clash meta内核（旧版clash不行）**的clash软件，导入如下配置并选择【虚拟网卡/TUN模式】启动（**注意不是订阅地址！**）：
+正常开启dev-sidecar后（建议打开dev-sidecar中的【系统代理-代理HTTP请求】），请使用任意支持 **clash meta内核（旧版clash不行！）** 的clash软件，导入如下配置并选择 **【虚拟网卡/TUN模式】** 启动（**注意不是订阅地址！**）：
 
 ```yaml
 mode: rule
