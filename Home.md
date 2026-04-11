@@ -1,16 +1,18 @@
-> **给作者打个广告：**<br>
+> **给作者打个广告：**
+
 > [https://github.com/certd/certd](https://github.com/certd/certd) 我的开源证书管理工具项目，全自动申请和部署证书，有需求的可以去试试，帮忙点个star
 
-> 注：Wiki还在完善中，敬请期待更多内容。<br>
-> 说明：以下文档均以最新版本进行编写，请下载最新版DS后，再参考以下文档使用！<br>
+> 注：Wiki还在完善中，敬请期待更多内容。
 
-# 一、下载安装：
+> 说明：以下文档均以最新版本进行编写，请下载最新版DS后，再参考以下文档使用！
 
-访问 https://github.com/docmirror/dev-sidecar/releases 页面，下载对应操作系统的安装程序进行安装。
+# 一、下载安装
+
+访问 <https://github.com/docmirror/dev-sidecar/releases> 页面，下载对应操作系统的安装程序进行安装。
 
 如安装有问题，请查看 [各平台安装说明](https://github.com/docmirror/dev-sidecar/wiki/%E5%90%84%E5%B9%B3%E5%8F%B0%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E)
 
-# 二、功能使用说明：
+# 二、功能使用说明
 
 1. [`加速服务`使用说明](https://github.com/docmirror/dev-sidecar/wiki/%E5%8A%A0%E9%80%9F%E6%9C%8D%E5%8A%A1%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
 2. 系统代理使用说明：
@@ -28,7 +30,7 @@
 5. 帮助中心
 6. 反馈问题
 
-# 三、解决问题：
+# 三、解决问题
 
 1. [解决Github访问不了或速度很慢的问题](https://github.com/docmirror/dev-sidecar/wiki/%E8%A7%A3%E5%86%B3Github%E8%AE%BF%E9%97%AE%E4%B8%8D%E4%BA%86%E6%88%96%E9%80%9F%E5%BA%A6%E5%BE%88%E6%85%A2%E7%9A%84%E9%97%AE%E9%A2%98)
 2. [Linux安装证书失败的避坑](https://github.com/docmirror/dev-sidecar/issues/238)
@@ -49,4 +51,4 @@
 
 # 五、版本更新日志
 
-https://github.com/docmirror/dev-sidecar/releases
+<https://github.com/docmirror/dev-sidecar/releases>
